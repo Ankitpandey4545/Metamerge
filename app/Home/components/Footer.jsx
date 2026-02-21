@@ -52,7 +52,7 @@
         <div>
           <h3 className="text-xl font-semibold mb-4">Contact Info</h3>
           <p className="text-gray-200 mb-2">
-            B-334, Plot A-4, Sector 132, Noida, Uttar Pradesh, 201301
+             C-86 Alpha 1 greater noida 201310
           </p>
           <p className="text-gray-200 mb-2">
             metamerge745@gmail.com

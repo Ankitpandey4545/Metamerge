@@ -120,7 +120,7 @@ export default function ContactPage() {
               <div>
                 <h3 className="font-semibold text-lg">Address</h3>
                 <p>
-                  B-334, Plot A-4, Sector 132, Noida, Uttar Pradesh, 201301
+                  C-86 Alpha 1 greater noida 201310
                 </p>
               </div>
             </div>
