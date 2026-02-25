@@ -6,37 +6,26 @@ export default function Navbar() {
   return (
     <>
       {/* ================= TOP BAR ================= */}
-      <div className="bg-[#0A66C2] text-white text-sm py-2 px-6">
-        <div className="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-2">
-
-          {/* Left Side - Support */}
-          <a
-            href="tel:8787054829"
-            className="hover:underline"
-          >
+      <div className="bg-[#0A66C2] text-white text-xs sm:text-sm py-2 px-4 sm:px-6 lg:px-12">
+        <div className="max-w-7xl mx-auto flex flex-col sm:flex-row justify-between items-center gap-2 text-center sm:text-left">
+          <a href="tel:8787054829" className="hover:underline">
             📞 Contact for Support:
-            <span className="font-semibold ml-1">
-              +91 87870 54829
-            </span>
+            <span className="font-semibold ml-1">+91 7827944832</span>
           </a>
-
-          {/* Right Side - Sales */}
-          <a
-            href="tel:8787054829"
-            className="hover:underline"
-          >
+          <a href="tel:8787054829" className="hover:underline">
             📞 Contact to Sales Team:
-            <span className="font-semibold ml-1">
-              +91 87870 54829
-            </span>
+            <span className="font-semibold ml-1">+91 7827944832</span>
           </a>
-
         </div>
       </div>
 
       {/* ================= MAIN NAVBAR ================= */}
-      <nav className="px-8 py-0 text-[#0A66C2] bg-white shadow-sm">
-        <div className="flex items-center justify-between">
+      <nav className="bg-white shadow-sm px-4 sm:px-6 lg:px-12 py-3 relative">
+
+        {/* Hidden Checkbox (Peer Must Be Top Level) */}
+        <input id="menu-toggle" type="checkbox" className="hidden peer" />
+
+        <div className="max-w-7xl mx-auto flex items-center justify-between">
 
           {/* Logo */}
           <Link href="/">
@@ -45,21 +34,20 @@ export default function Navbar() {
               alt="logo"
               width={150}
               height={40}
-              className="object-contain cursor-pointer"
+              className="object-contain cursor-pointer w-[120px] sm:w-[140px] lg:w-[150px]"
             />
           </Link>
 
-          {/* Mobile Menu Toggle */}
-          <input id="menu-toggle" type="checkbox" className="hidden peer" />
+          {/* Hamburger Icon */}
           <label
             htmlFor="menu-toggle"
-            className="md:hidden text-2xl cursor-pointer"
+            className="md:hidden text-3xl cursor-pointer select-none"
           >
             ☰
           </label>
 
-          {/* Desktop Menu */}
-          <ul className="hidden md:flex items-center gap-25 font-semibold">
+          {/* ================= DESKTOP MENU ================= */}
+          <ul className="hidden md:flex items-center gap-6 lg:gap-25 font-semibold text-sm lg:text-base">
 
             <Link href="/">
               <NavMotion>Home</NavMotion>
@@ -68,18 +56,26 @@ export default function Navbar() {
             {/* Services Dropdown */}
             <div className="relative group">
               <NavMotion>Services</NavMotion>
-              <ul className="absolute left-0 mt-2 w-56 bg-white shadow-lg rounded-md opacity-0 group-hover:opacity-100 transition-opacity duration-300 z-50">
-                <li className="px-4 py-2 hover:bg-blue-50 cursor-pointer">
-                  Digital marketing services
+              <ul className="absolute left-0 mt-3 w-56 bg-white   rounded-md opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
+                <li>
+                  <Link href="/services/digital-marketing" className="block px-4 py-2 hover:bg-blue-50">
+                    Digital Marketing Services
+                  </Link>
                 </li>
-                <li className="px-4 py-2 hover:bg-blue-50 cursor-pointer">
-                  Website development
+                <li>
+                  <Link href="/services/website-development" className="block px-4 py-2 hover:bg-blue-50">
+                    Website Development
+                  </Link>
                 </li>
-                <li className="px-4 py-2 hover:bg-blue-50 cursor-pointer">
-                  WhatsApp Business API
+                <li>
+                  <Link href="/services/whatsapp-api" className="block px-4 py-2 hover:bg-blue-50">
+                    WhatsApp Business API
+                  </Link>
                 </li>
-                <li className="px-4 py-2 hover:bg-blue-50 cursor-pointer">
-                  Meta Ads
+                <li>
+                  <Link href="/services/meta-ads" className="block px-4 py-2 hover:bg-blue-50">
+                    Meta Ads
+                  </Link>
                 </li>
               </ul>
             </div>
@@ -94,24 +90,22 @@ export default function Navbar() {
               <NavMotion>Pricing</NavMotion>
             </Link>
 
-            {/* Book Demo Button */}
             <li>
               <a
                 href="https://wa.me/918187944832?text=Hello%20I%20want%20to%20book%20a%20demo"
                 target="_blank"
                 rel="noopener noreferrer"
               >
-                <button className="bg-[#0A66C2] text-white px-5 py-2 rounded-lg font-semibold hover:bg-[#084a91] transition">
+                <button className="bg-[#0A66C2] text-white px-4 py-2 rounded-lg font-semibold hover:bg-[#084a91] transition">
                   Book Demo
                 </button>
               </a>
             </li>
-
           </ul>
         </div>
 
         {/* ================= MOBILE MENU ================= */}
-        <ul className="hidden peer-checked:flex flex-col items-center gap-6 py-6 font-semibold bg-white shadow-md md:hidden">
+        <ul className="peer-checked:flex hidden flex-col items-center text-center gap-5 py-6 font-semibold bg-white shadow-md md:hidden text-sm transition-all duration-300">
 
           <Link href="/">
             <li className="cursor-pointer hover:text-[#0A66C2] transition">
@@ -119,9 +113,11 @@ export default function Navbar() {
             </li>
           </Link>
 
-          <li className="cursor-pointer hover:text-[#0A66C2] transition">
-            Services
-          </li>
+          <Link href="/services">
+            <li className="cursor-pointer hover:text-[#0A66C2] transition">
+              Services
+            </li>
+          </Link>
 
           <Link href="/contact">
             <li className="cursor-pointer hover:text-[#0A66C2] transition">
@@ -145,13 +141,13 @@ export default function Navbar() {
               target="_blank"
               rel="noopener noreferrer"
             >
-              <button className="bg-[#0A66C2] text-white px-5 py-2 rounded-lg font-semibold hover:bg-[#084a91] transition">
+              <button className="bg-[#0A66C2] text-white px-5 py-2 rounded-lg text-sm font-semibold hover:bg-[#084a91] transition">
                 Book Demo
               </button>
             </a>
           </li>
-
         </ul>
+
       </nav>
     </>
   );

@@ -55,10 +55,10 @@ export default function Page() {
       {/* ============================= */}
 
       {activePlan === "window" && (
-        <div className="max-w-7xl mx-auto grid md:grid-cols-3 gap-8">
+        <div className="max-w-7xl mx-auto grid md:grid-cols-3 gap-8 ">
 
           {/* Starter */}
-          <div className="bg-white rounded-2xl shadow-md p-8 border">
+          <div className= "bg-white rounded-2xl shadow-xl p-10 border-2 border-blue-600 relative scale-105">
             <h2 className="text-2xl font-semibold mb-2">Starter</h2>
             <p className="text-4xl font-bold mb-2">
               ₹999 <span className="text-base text-gray-500">/ year</span>
@@ -97,9 +97,7 @@ export default function Page() {
 
           {/* Professional */}
           <div className="bg-white rounded-2xl shadow-xl p-10 border-2 border-blue-600 relative scale-105">
-            <span className="absolute top-0 right-0 bg-blue-600 text-white text-xs px-4 py-1 rounded-bl-xl rounded-tr-2xl">
-              Most Popular
-            </span>
+          
 
             <h2 className="text-2xl font-semibold mb-2 text-blue-600">
               Professional
@@ -141,10 +139,10 @@ export default function Page() {
           </div>
 
           {/* Enterprise */}
-          <div className="bg-white rounded-2xl shadow-md p-8 border">
+          <div className= "bg-white rounded-2xl shadow-xl p-10 border-2 border-blue-600 relative scale-105">
             <h2 className="text-2xl font-semibold mb-2">Enterprise</h2>
             <p className="text-4xl font-bold mb-2">
-              ₹24,99 <span className="text-base text-gray-500">/ year</span>
+              ₹2,499 <span className="text-base text-gray-500">/ year</span>
             </p>
             <p className="text-gray-500 mb-6">High volume businesses</p>
 
@@ -196,13 +194,13 @@ export default function Page() {
             },
             {
               title: "Professional",
-              price: "₹24,99",
+              price: "₹2,499",
               desc: "Cloud based pro",
               device: "2 WhatsApp Device",
             },
             {
               title: "Enterprise",
-              price: "₹34,99",
+              price: "₹3,499",
               desc: "Cloud enterprise",
               device: "5 WhatsApp Device",
             },

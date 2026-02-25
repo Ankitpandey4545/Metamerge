@@ -1,0 +1,137 @@
+import Link from "next/link";
+
+export default function ServicesPage() {
+  return (
+    <section className="bg-gray-50 min-h-screen">
+
+      {/* ================= HERO SECTION ================= */}
+      <div className="px-6 lg:px-20 py-16 text-center">
+        <h1 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-[#0A66C2]">
+          Our Professional Services
+        </h1>
+
+        <p className="mt-6 text-gray-600 max-w-3xl mx-auto text-base sm:text-lg">
+          We provide complete digital solutions to help your business grow online.
+          From website development to performance marketing and automation,
+          we deliver results that matter.
+        </p>
+      </div>
+
+      {/* ================= SERVICES CARDS ================= */}
+      <div className="px-6 lg:px-20 pb-16">
+        <div className="max-w-7xl mx-auto grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+
+          {/* Digital Marketing */}
+          <Link href="/services/digital-marketing">
+            <div className="bg-white shadow-md rounded-xl p-6 hover:shadow-xl transition cursor-pointer">
+              <h2 className="text-xl font-semibold mb-3 text-[#0A66C2]">
+                Digital Marketing
+              </h2>
+              <p className="text-gray-600 text-sm">
+                SEO, Social Media Marketing, Google Ads and complete performance campaigns.
+              </p>
+            </div>
+          </Link>
+
+          {/* Website Development */}
+          <Link href="/services/website-development">
+            <div className="bg-white shadow-md rounded-xl p-6 hover:shadow-xl transition cursor-pointer">
+              <h2 className="text-xl font-semibold mb-3 text-[#0A66C2]">
+                Website Development
+              </h2>
+              <p className="text-gray-600 text-sm">
+                Modern, fast and SEO-friendly websites for businesses and startups.
+              </p>
+            </div>
+          </Link>
+
+          {/* WhatsApp API */}
+          <Link href="/services/whatsapp-api">
+            <div className="bg-white shadow-md rounded-xl p-6 hover:shadow-xl transition cursor-pointer">
+              <h2 className="text-xl font-semibold mb-3 text-[#0A66C2]">
+                WhatsApp Business API
+              </h2>
+              <p className="text-gray-600 text-sm">
+                Automate customer communication and run bulk messaging campaigns.
+              </p>
+            </div>
+          </Link>
+
+          {/* Meta Ads */}
+          <Link href="/services/meta-ads">
+            <div className="bg-white shadow-md rounded-xl p-6 hover:shadow-xl transition cursor-pointer">
+              <h2 className="text-xl font-semibold mb-3 text-[#0A66C2]">
+                Meta Ads Management
+              </h2>
+              <p className="text-gray-600 text-sm">
+                Facebook & Instagram ad campaigns focused on ROI and lead generation.
+              </p>
+            </div>
+          </Link>
+
+        </div>
+      </div>
+
+      {/* ================= WHY CHOOSE US ================= */}
+      <div className="bg-white py-16 px-6 lg:px-20">
+        <div className="max-w-6xl mx-auto text-center space-y-8">
+          <h2 className="text-2xl sm:text-3xl font-bold text-[#0A66C2]">
+            Why Choose Us?
+          </h2>
+
+          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-8 mt-10 text-left">
+            <div>
+              <h3 className="font-semibold mb-2">Experienced Team</h3>
+              <p className="text-gray-600 text-sm">
+                Skilled professionals with real industry experience.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-semibold mb-2">Result Driven</h3>
+              <p className="text-gray-600 text-sm">
+                Strategies focused on growth, leads, and revenue.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-semibold mb-2">Affordable Pricing</h3>
+              <p className="text-gray-600 text-sm">
+                Cost-effective digital solutions for every business size.
+              </p>
+            </div>
+
+            <div>
+              <h3 className="font-semibold mb-2">Dedicated Support</h3>
+              <p className="text-gray-600 text-sm">
+                24/7 assistance and continuous optimization support.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      {/* ================= CTA SECTION ================= */}
+      <div className="bg-[#0A66C2] text-white py-14 px-6 lg:px-20 text-center">
+        <h2 className="text-2xl sm:text-3xl font-bold">
+          Ready to Grow Your Business?
+        </h2>
+
+        <p className="mt-4 text-sm sm:text-base">
+          Book a free consultation and let’s build something amazing together.
+        </p>
+
+        <a
+          href="https://wa.me/918187944832?text=Hello%20I%20want%20to%20book%20a%20demo"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <button className="mt-6 bg-white text-[#0A66C2] px-6 py-3 rounded-lg font-semibold hover:bg-gray-200 transition">
+            Book Free Demo
+          </button>
+        </a>
+      </div>
+
+    </section>
+  );
+}
